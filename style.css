@@ -1316,31 +1316,40 @@ html, body {
   .swot-list li { font-size: 0.65rem; }
   .swot-title { font-size: 1.4rem; }
 
-  /* Value Stack (slide 15) */
-  .scene--value-stack { padding: 0.8rem 1.2rem; }
-  .vs-wrapper { gap: 0.5rem; }
-  .vs-title { font-size: 1.3rem; }
-  .vs-row { padding: 0.4rem 0.7rem; gap: 0.6rem; }
-  .vs-row-icon { width: 24px; height: 24px; font-size: 0.75rem; }
-  .vs-row-title { font-size: 0.72rem; }
-  .vs-row-desc { font-size: 0.58rem; }
-  .vs-total-row { padding: 0.55rem 0.8rem; }
-  .vs-total-value { font-size: 1.1rem; }
-  .vs-traffic { padding: 0.45rem 0.7rem; }
-  .vs-traffic-rows { flex-direction: column; gap: 0.3rem; }
-  .vs-traffic-value { font-size: 0.85rem; }
+  /* Value Stack (slide 15) — scrollable on mobile */
+  .scene--value-stack { padding: 1.2rem 1.2rem !important; align-items: flex-start; overflow-y: auto; -webkit-overflow-scrolling: touch; }
+  .vs-wrapper { gap: 0.4rem; width: 100%; }
+  .vs-eyebrow { font-size: 0.5rem; }
+  .vs-title { font-size: 1.2rem; }
+  .vs-list { gap: 0.22rem; }
+  .vs-row { padding: 0.35rem 0.65rem; gap: 0.5rem; }
+  .vs-row-icon { width: 22px; height: 22px; font-size: 0.7rem; }
+  .vs-row-title { font-size: 0.7rem; }
+  .vs-row-desc { font-size: 0.56rem; line-height: 1.3; }
+  .vs-total-row { padding: 0.5rem 0.75rem; }
+  .vs-total-label { font-size: 0.52rem; }
+  .vs-total-value { font-size: 1rem; }
+  .vs-traffic { padding: 0.4rem 0.65rem; }
+  .vs-traffic-rows { flex-direction: column; gap: 0.25rem; }
+  .vs-traffic-period { font-size: 0.5rem; }
+  .vs-traffic-value { font-size: 0.82rem; }
+  .vs-traffic-note { font-size: 0.52rem; }
 
-  /* Roadmap (slide cronograma) */
-  .scene--roadmap { padding: 0.8rem 1.2rem; }
-  .rm-wrapper { gap: 0.6rem; }
-  .rm-title { font-size: 1.3rem; }
-  .rm-row { flex-direction: column; gap: 0.25rem; padding: 0.5rem 0.7rem; }
-  .rm-period-tag { min-width: unset; }
-  .rm-row-label { font-size: 0.76rem; }
-  .rm-row-detail { font-size: 0.64rem; }
-  .rm-metrics { padding: 0.6rem 0.8rem; }
-  .rm-metrics-grid { grid-template-columns: 1fr; gap: 0.5rem; }
-  .rm-metric-list li { font-size: 0.64rem; }
+  /* Roadmap (slide cronograma) — scrollable on mobile */
+  .scene--roadmap { padding: 1.2rem 1.2rem !important; align-items: flex-start; overflow-y: auto; -webkit-overflow-scrolling: touch; }
+  .rm-wrapper { gap: 0.5rem; width: 100%; }
+  .rm-eyebrow { font-size: 0.5rem; }
+  .rm-title { font-size: 1.2rem; }
+  .rm-periods { gap: 0.22rem; }
+  .rm-row { flex-direction: row; gap: 0.5rem; padding: 0.4rem 0.65rem; align-items: flex-start; }
+  .rm-period-tag { min-width: 60px; font-size: 0.55rem; padding-top: 0.1rem; }
+  .rm-row-label { font-size: 0.7rem; }
+  .rm-row-detail { font-size: 0.6rem; }
+  .rm-metrics { padding: 0.5rem 0.75rem; }
+  .rm-metrics-title { font-size: 0.52rem; margin-bottom: 0.4rem; }
+  .rm-metrics-grid { grid-template-columns: 1fr; gap: 0.4rem; }
+  .rm-metric-header span { font-size: 0.62rem; }
+  .rm-metric-list li { font-size: 0.6rem; }
 
   /* Pricing Table */
   .scene--pricing { padding: 0.8rem 1.2rem; }
